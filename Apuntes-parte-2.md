@@ -1,0 +1,1 @@
+apuntes de la clase del 2/10/2019 y 11/10/2019
